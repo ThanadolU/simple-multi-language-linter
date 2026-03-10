@@ -1,0 +1,120 @@
+/* .main-screen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+#root {
+  min-width: 1300px;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 2rem;
+  /* text-align: center; */
+}
+
+.workspace {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.code-editor-panel {
+  flex: 2;
+  overflow: auto;
+  /* max-height: 500px; */
+}
+
+.lint-result-panel {
+  flex: 1;
+  min-width: 620px;
+  max-height: 500px;
+  overflow-y: auto;
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+
+  background: var(--surface);
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+}
+
+.spin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.app-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  /* padding: 10px 12px 2px; */
+}
+
+.app-title {
+  margin: 0 0 10px 0;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.app-subtitle {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0 12px 6px;
+}
+
+/* .logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
